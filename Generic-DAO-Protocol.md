@@ -24,7 +24,7 @@ Unless you defined the transfer() method to return self.
 ### save(_ object: T, completion: @escaping (_ : Bool) -> () )
 This function saves the object using realm
 
-### saveAutoincrement<T>(_ object: T, completion: @escaping (Bool) -> ()) where T:Object, T:Transferrable, T:Autoincrement
+### saveAutoincrement<T>(_ object: T, completion: @escaping (Bool) -> ()) where T:Object, T:Transferrable, T:Autoincrement
 
 In order to call this function, you need your object to extend:
 * Object
