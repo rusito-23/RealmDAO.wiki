@@ -19,6 +19,8 @@ Unless you defined the transfer() method to return self.
 
 * realm
 
+## Method specification
+
 ### save(_ object: T, completion: @escaping (_ : Bool) -> () )
 This function saves the object using realm
 
