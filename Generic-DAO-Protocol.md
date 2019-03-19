@@ -36,3 +36,9 @@ Using this method, your object id will auto-increment (using the max saved id in
 ### saveAll(_ objects: [T], completion: @escaping (_ : Int) -> () )
 
 This function calls the save() method for every object in the parameter list.
+
+
+## realm attribute explanation
+
+If you wish to use Realm() in your project, besides the RealmDAO, you may find some problems.
+In order to allow the user to have access to the same Realm the library uses, the GenericDAO contains this attribute, which allows you to make your own queries.
